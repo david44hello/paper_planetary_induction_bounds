@@ -1,0 +1,39 @@
+paper_label	lean_declaration	lean_file	status	inputs_or_scope_note
+Master Lemma 0(A)(i)	PlanetaryInduction.master0A_weak_ampere_energy	PlanetaryInduction/MasterLemma0.lean	compared	Given weak Ampère variational identities (Hilbert space inner product)
+Master Lemma 0(A)(ii)	PlanetaryInduction.master0A_QtildeLaplace_le_theta_Mtot	PlanetaryInduction/MasterLemma0.lean	compared	Given SphericalSpectralMeasure (OT-1..OT-4)
+Master Lemma 0(A)(iii) primal	PlanetaryInduction.master0A_primal_min	PlanetaryInduction/MasterLemma0.lean	compared	Given real Hilbert-space Euler-Lagrange equation (OT-10)
+Master Lemma 0(A)(iii) dual	PlanetaryInduction.master0A_dual_young	PlanetaryInduction/MasterLemma0.lean	compared	Given Young inequality for conductivity tensor (OT-10)
+Master Lemma 0(A)(iii) Poisson	PlanetaryInduction.master0A_poisson_bridge_finite	PlanetaryInduction/MasterLemma0.lean	compared	Finite discrete spectral measure ([Fintype K]); infinite limit via OT-11
+Master Lemma 0(B)(i)	PlanetaryInduction.master0B_swift_skew_zero_iff	PlanetaryInduction/MasterLemma0.lean	compared	Unconditional 2x2 matrix identity
+Master Lemma 0(B)(ii)	PlanetaryInduction.master0B_coercivity_rotation	PlanetaryInduction/MasterLemma0.lean	compared	Unconditional sector coercivity rotation inequality
+Master Lemma 0(B)(iii) Poisson	PlanetaryInduction.master0B_poisson_bridge_finite	PlanetaryInduction/MasterLemma0.lean	compared	Finite discrete MT measure ([Fintype K]); infinite limit via OT-6, OT-11
+Theorem 1(a) spherical	PlanetaryInduction.theorem1a_spherical_GH_posSemidef	PlanetaryInduction/Theorem1.lean	compared	Finite discrete spherical spectral measure ([Fintype K])
+Theorem 1(a) periodic MT	PlanetaryInduction.theorem1a_periodic_K0K1_posSemidef	PlanetaryInduction/Theorem1.lean	compared	Finite discrete periodic MT spectral measure ([Fintype K])
+Theorem 1(b) galvanic	PlanetaryInduction.theorem1b_galvanic_invariance	PlanetaryInduction/Theorem1.lean	compared	Unconditional 2x2 matrix identity
+Theorem 1(b) similarity	PlanetaryInduction.theorem1b_similar_to_posSemidef	PlanetaryInduction/Theorem1.lean	compared	Unconditional 2x2 real PSD similarity
+Theorem 1(b) spectral iff	PlanetaryInduction.theorem1b_passive_iff_similar_psd	PlanetaryInduction/Theorem1.lean	compared	Unconditional 2x2 characterization
+Theorem 1(b) skew iff	PlanetaryInduction.theorem1b_passive_iff_skew	PlanetaryInduction/Theorem1.lean	compared	Given Caldwell-Bibby-Brown SVD parameterization hypotheses (OT-9)
+Theorem 1(c)(i)	PlanetaryInduction.theorem1c_port_flux_balance	PlanetaryInduction/Theorem1.lean	compared	Unconditional Lebesgue integral identity
+Theorem 1(c)(ii)	PlanetaryInduction.theorem1c_planar_spiral_obstruction	PlanetaryInduction/Theorem1.lean	compared	Unconditional complex exponential spiral reversal and laminate kappa_eff > 1 (OT-13)
+Theorem 2(a) block ceiling	PlanetaryInduction.theorem2a_depth_block_and_pinv	PlanetaryInduction/Theorem2.lean	compared	Finite discrete spectral measure; Albert generalized Schur complement proved in LinearAlgebra.lean
+Theorem 2(a) scalar ceiling	PlanetaryInduction.theorem2a_scalar_depth_ceiling	PlanetaryInduction/Theorem2.lean	compared	Unconditional algebraic inversion of single-mode ceiling
+Theorem 2(a) dipole law	PlanetaryInduction.theorem2a_dipole_phase_free_ceiling	PlanetaryInduction/Theorem2.lean	compared	Unconditional Introduction Law and Europa phase-free depth ceiling
+Theorem 2(a) strict Schur	PlanetaryInduction.theorem2a_strict_block_schur	PlanetaryInduction/Theorem2.lean	compared	Unconditional strictly positive-definite block-Schur elimination
+Theorem 2(b) L1 floor	PlanetaryInduction.theorem2b_L1_block_and_pinv	PlanetaryInduction/Theorem2.lean	compared	Finite discrete spectral measure; Albert generalized Schur complement proved in LinearAlgebra.lean
+Theorem 2(b) zonal dipole	PlanetaryInduction.theorem2b_zonal_dipole_conductance_floor	PlanetaryInduction/Theorem2.lean	compared	Given L1 conductance upper bound (OT-8); unconditional algebraic chain
+Theorem 2(c) MT depth	PlanetaryInduction.theorem2c_mt_depth_bound	PlanetaryInduction/Theorem2.lean	compared	Given K1 >= 1 A0 1^H (from Theorem 1a)
+Theorem 2(c) MT conductance	PlanetaryInduction.theorem2c_mt_conductance_floor	PlanetaryInduction/Theorem2.lean	compared	Given K0 >= e0 M0 e0^H (from Theorem 1a)
+Theorem 3(a) coercivity	PlanetaryInduction.theorem3a_cayley_coercivity	PlanetaryInduction/Theorem3.lean	compared	Finite-mode Cayley admittance given 0 <= Q <= theta Q_inf(a)
+Theorem 3(a) uniform shell	PlanetaryInduction.theorem3a_uniform_shell_admittance	PlanetaryInduction/Theorem3.lean	compared	Unconditional scalar Cayley identity
+Theorem 3(a) Schur	PlanetaryInduction.theorem3a_schur_elimination_le	PlanetaryInduction/Theorem3.lean	compared	Unconditional finite-mode Schur elimination
+Theorem 3(b) sandwich	PlanetaryInduction.theorem3b_ocean_mantle_sandwich	PlanetaryInduction/Theorem3.lean	compared	Given OceanMantleVarSystem shared-potential quadratic forms (OT-14)
+Theorem 3(c) 1D mantle	PlanetaryInduction.theorem3c_1d_mantle_enclosure	PlanetaryInduction/Theorem3.lean	compared	Given OceanMantleVarSystem with 1D mantle minimum at phi = 0 (OT-14)
+Theorem 3(c) rigidity core	PlanetaryInduction.theorem3c_rigidity_isotropy_iff	PlanetaryInduction/Theorem3.lean	compared	Unconditional 2x2 algebraic isotropy core (PDE elliptic lifting on S^2 not formalized)
+Theorem 3(c) percolation	PlanetaryInduction.theorem3c_fenchel_percolation_lower	PlanetaryInduction/Theorem3.lean	compared	Given Young duality inequality for divergence-free trial current (OT-10)
+Theorem 4(a)	PlanetaryInduction.theorem4a_broadband_quadrature_sum_rule	PlanetaryInduction/Theorem4.lean	compared	Finite discrete spectral measure; high-frequency M_tot <= Q_inf bound as hypothesis (OT-12)
+Theorem 4(b)	PlanetaryInduction.theorem4b_heterogeneity_suppression_sum_rule	PlanetaryInduction/Theorem4.lean	compared	Finite discrete spectral measure; degree-l trace L1 bound as hypothesis (OT-8)
+Theorem 4(c)	PlanetaryInduction.theorem4c_mt_penetration_sum_rule	PlanetaryInduction/Theorem4.lean	compared	Finite discrete Regime (III) MT measure with static limit and overburden shift
+Theorem 5(a) envelope	PlanetaryInduction.theorem5a_spherical_voigt_reuss_envelope	PlanetaryInduction/Theorem5.lean	compared	Given primal Unsöld isotropy (OT-8) and eps -> 0 regularized Reuss limits (OT-10, OT-11)
+Theorem 5(a) conductance	PlanetaryInduction.theorem5a_zero_freq_conductance_corollary	PlanetaryInduction/Theorem5.lean	compared	Unconditional zero-frequency slope conductance monotonicity
+Theorem 5(b) envelope	PlanetaryInduction.theorem5b_mt_voigt_reuss_envelope	PlanetaryInduction/Theorem5.lean	compared	Given primal Voigt bound and eps -> 0 regularized Reuss limits (OT-10, OT-11)
+Theorem 5(b) dipping 3x3	PlanetaryInduction.theorem5b_dipping_anisotropy_3x3_vs_2x2	PlanetaryInduction/Theorem5.lean	compared	Unconditional 3x3 vs 2x2 dipping-anisotropy strict separation

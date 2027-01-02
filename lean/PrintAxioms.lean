@@ -1,0 +1,140 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import PlanetaryInduction
+
+/-!
+# Axiom Verification Audit
+
+Prints the elaborated types and axiom dependencies for all 38 compared headline declarations
+and all 5 concrete non-vacuous witnesses.
+-/
+
+#check @PlanetaryInduction.master0A_weak_ampere_energy
+#print axioms PlanetaryInduction.master0A_weak_ampere_energy
+
+#check @PlanetaryInduction.master0A_QtildeLaplace_le_theta_Mtot
+#print axioms PlanetaryInduction.master0A_QtildeLaplace_le_theta_Mtot
+
+#check @PlanetaryInduction.master0A_primal_min
+#print axioms PlanetaryInduction.master0A_primal_min
+
+#check @PlanetaryInduction.master0A_dual_young
+#print axioms PlanetaryInduction.master0A_dual_young
+
+#check @PlanetaryInduction.master0A_poisson_bridge_finite
+#print axioms PlanetaryInduction.master0A_poisson_bridge_finite
+
+#check @PlanetaryInduction.master0B_swift_skew_zero_iff
+#print axioms PlanetaryInduction.master0B_swift_skew_zero_iff
+
+#check @PlanetaryInduction.master0B_coercivity_rotation
+#print axioms PlanetaryInduction.master0B_coercivity_rotation
+
+#check @PlanetaryInduction.master0B_poisson_bridge_finite
+#print axioms PlanetaryInduction.master0B_poisson_bridge_finite
+
+#check @PlanetaryInduction.theorem1a_spherical_GH_posSemidef
+#print axioms PlanetaryInduction.theorem1a_spherical_GH_posSemidef
+
+#check @PlanetaryInduction.theorem1a_periodic_K0K1_posSemidef
+#print axioms PlanetaryInduction.theorem1a_periodic_K0K1_posSemidef
+
+#check @PlanetaryInduction.theorem1b_galvanic_invariance
+#print axioms PlanetaryInduction.theorem1b_galvanic_invariance
+
+#check @PlanetaryInduction.theorem1b_similar_to_posSemidef
+#print axioms PlanetaryInduction.theorem1b_similar_to_posSemidef
+
+#check @PlanetaryInduction.theorem1b_passive_iff_similar_psd
+#print axioms PlanetaryInduction.theorem1b_passive_iff_similar_psd
+
+#check @PlanetaryInduction.theorem1b_passive_iff_skew
+#print axioms PlanetaryInduction.theorem1b_passive_iff_skew
+
+#check @PlanetaryInduction.theorem1c_port_flux_balance
+#print axioms PlanetaryInduction.theorem1c_port_flux_balance
+
+#check @PlanetaryInduction.theorem1c_planar_spiral_obstruction
+#print axioms PlanetaryInduction.theorem1c_planar_spiral_obstruction
+
+#check @PlanetaryInduction.theorem2a_depth_block_and_pinv
+#print axioms PlanetaryInduction.theorem2a_depth_block_and_pinv
+
+#check @PlanetaryInduction.theorem2a_scalar_depth_ceiling
+#print axioms PlanetaryInduction.theorem2a_scalar_depth_ceiling
+
+#check @PlanetaryInduction.theorem2a_dipole_phase_free_ceiling
+#print axioms PlanetaryInduction.theorem2a_dipole_phase_free_ceiling
+
+#check @PlanetaryInduction.theorem2a_strict_block_schur
+#print axioms PlanetaryInduction.theorem2a_strict_block_schur
+
+#check @PlanetaryInduction.theorem2b_L1_block_and_pinv
+#print axioms PlanetaryInduction.theorem2b_L1_block_and_pinv
+
+#check @PlanetaryInduction.theorem2b_zonal_dipole_conductance_floor
+#print axioms PlanetaryInduction.theorem2b_zonal_dipole_conductance_floor
+
+#check @PlanetaryInduction.theorem2c_mt_depth_bound
+#print axioms PlanetaryInduction.theorem2c_mt_depth_bound
+
+#check @PlanetaryInduction.theorem2c_mt_conductance_floor
+#print axioms PlanetaryInduction.theorem2c_mt_conductance_floor
+
+#check @PlanetaryInduction.theorem3a_cayley_coercivity
+#print axioms PlanetaryInduction.theorem3a_cayley_coercivity
+
+#check @PlanetaryInduction.theorem3a_uniform_shell_admittance
+#print axioms PlanetaryInduction.theorem3a_uniform_shell_admittance
+
+#check @PlanetaryInduction.theorem3a_schur_elimination_le
+#print axioms PlanetaryInduction.theorem3a_schur_elimination_le
+
+#check @PlanetaryInduction.theorem3b_ocean_mantle_sandwich
+#print axioms PlanetaryInduction.theorem3b_ocean_mantle_sandwich
+
+#check @PlanetaryInduction.theorem3c_1d_mantle_enclosure
+#print axioms PlanetaryInduction.theorem3c_1d_mantle_enclosure
+
+#check @PlanetaryInduction.theorem3c_rigidity_isotropy_iff
+#print axioms PlanetaryInduction.theorem3c_rigidity_isotropy_iff
+
+#check @PlanetaryInduction.theorem3c_fenchel_percolation_lower
+#print axioms PlanetaryInduction.theorem3c_fenchel_percolation_lower
+
+#check @PlanetaryInduction.theorem4a_broadband_quadrature_sum_rule
+#print axioms PlanetaryInduction.theorem4a_broadband_quadrature_sum_rule
+
+#check @PlanetaryInduction.theorem4b_heterogeneity_suppression_sum_rule
+#print axioms PlanetaryInduction.theorem4b_heterogeneity_suppression_sum_rule
+
+#check @PlanetaryInduction.theorem4c_mt_penetration_sum_rule
+#print axioms PlanetaryInduction.theorem4c_mt_penetration_sum_rule
+
+#check @PlanetaryInduction.theorem5a_spherical_voigt_reuss_envelope
+#print axioms PlanetaryInduction.theorem5a_spherical_voigt_reuss_envelope
+
+#check @PlanetaryInduction.theorem5a_zero_freq_conductance_corollary
+#print axioms PlanetaryInduction.theorem5a_zero_freq_conductance_corollary
+
+#check @PlanetaryInduction.theorem5b_mt_voigt_reuss_envelope
+#print axioms PlanetaryInduction.theorem5b_mt_voigt_reuss_envelope
+
+#check @PlanetaryInduction.theorem5b_dipping_anisotropy_3x3_vs_2x2
+#print axioms PlanetaryInduction.theorem5b_dipping_anisotropy_3x3_vs_2x2
+
+#check @PlanetaryInduction.witnessUniformThinShell_nondegenerate
+#print axioms PlanetaryInduction.witnessUniformThinShell_nondegenerate
+
+#check @PlanetaryInduction.witness_phase_tensor_discriminating
+#print axioms PlanetaryInduction.witness_phase_tensor_discriminating
+
+#check @PlanetaryInduction.witnessOceanMantle_strict_sandwich
+#print axioms PlanetaryInduction.witnessOceanMantle_strict_sandwich
+
+#check @PlanetaryInduction.witness_dipping_anisotropy_concrete
+#print axioms PlanetaryInduction.witness_dipping_anisotropy_concrete
+
+#check @PlanetaryInduction.witness_spiral_kappa4
+#print axioms PlanetaryInduction.witness_spiral_kappa4
